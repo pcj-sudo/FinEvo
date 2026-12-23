@@ -1,0 +1,26 @@
+{
+  "n_attempts": 1,
+  "n_concurrent_trials": 1,
+  "retry": {
+    "max_retries": 0
+  },
+  "agents": [
+    {
+      "name": "oracle"
+    }
+  ],
+  "datasets": [
+    {
+      "path": "../examples/financialstatements1/tasks"
+    },
+    {
+      "path": "../examples/financialstatements2/tasks"
+    }
+  ],
+  "environment": {
+    "type": "docker"
+  },
+  "artifacts": [
+    "/app/output.xlsx"
+  ]
+}
